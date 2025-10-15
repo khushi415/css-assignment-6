@@ -1,0 +1,201 @@
+body {
+  background-image: url(./shara\ desert.jpg);
+  height: 700px;
+  width: 100%;
+  background-size: cover;
+}
+
+.header {
+  height: 100px;
+  width: 100%;
+}
+.nav {
+  display: flex;
+  justify-content: space-between;
+}
+
+.logo {
+  background-image: url(./logo.png);
+  background-size: contain;
+  background-repeat: no-repeat;
+  height: 50px;
+  width: 50px;
+  margin: 30px 80px;
+}
+
+.navbar{
+  margin: 40px;
+  margin-right: 125px;
+  display: flex;
+}
+.navbar a {
+  color: white;
+  font-size: 1rem;
+  margin-right: 25px;
+  text-decoration: none;
+}
+
+.house {
+  background-image: url(./menu.png);
+  height: 30px;
+  width: 30px;
+  margin-top: -5px;
+  background-color: gray;
+  background-size: contain;
+  background-repeat: no-repeat;
+  border-radius: 50%;
+}
+
+.content {
+  display: flex;
+  width: 100%;
+}
+
+.left {
+  height: 200px;
+  width: 100%;
+  margin-left: 75px;
+  margin-top: 50px;
+  font-weight: bold;
+}
+
+.left h1 {
+  color: white;
+  font-size: 7.5rem;
+  margin-bottom: 0px;
+  font-weight: bold;
+}
+
+.left h2 {
+  color: white;
+  margin-top: 0px;
+  font-size: 1.5rem;
+  margin-bottom: 0px;
+  font-weight: 900;
+}
+
+button {
+  width: 150px;
+  height: 35px;
+  font-size: 0.85rem;
+  font-weight: bold;
+  border-radius: 30px;
+  border: none;
+  margin-top: 25px;
+}
+
+button:hover {
+  background-color: rgb(200, 199, 199);
+}
+
+.right {
+  color: white;
+  display: flex;
+  flex-wrap: wrap;
+  width: 55%;
+  margin-right: 25px;
+}
+
+.card1 {
+  background-image: url(./pic-1.png);
+  background-size: cover;
+  background-repeat: no-repeat;
+  height: 300px;
+  width: 40%;
+  margin: 15px 10px;
+  border-radius: 30px;
+  transition-duration: 1s;
+}
+
+.card1 h4 {
+  font-size: 1.1rem;
+  margin-left: 10px;
+  margin-bottom: 0px;
+  color: white;
+}
+
+.card1 p {
+  font-size: 0.8rem;
+  margin-left: 10px;
+  color: white;
+  font-weight: 900;
+}
+
+.card2 {
+  background-image: url(./pic-2.png);
+  background-size: cover;
+  background-repeat: no-repeat;
+  height: 300px;
+  width: 40%;
+  margin: 15px 10px;
+  border-radius: 30px;
+  transition-duration: 1s;
+}
+
+.card2 h4 {
+  font-size: 1.1rem;
+  margin-left: 10px;
+  margin-bottom: 0px;
+  color:white;
+}
+
+.card2 p {
+  font-size: 0.8rem;
+  margin-left: 10px;
+  color: white;
+  font-weight: 900;
+}
+
+.card3 {
+  background-image: url(./pic-3.png);
+  background-size: cover;
+  background-repeat: no-repeat;
+  height: 300px;
+  width: 40%;
+  margin: 15px 10px;
+  border-radius: 30px;
+  transition-duration: 1s;
+}
+
+.card3 h4 {
+  font-size: 1.1rem;
+  margin-left: 10px;
+  margin-bottom: 0px;
+  color:white;
+}
+
+.card3 p{
+  font-size: 0.8rem;
+  margin-left: 10px;
+  color:white;
+  font-weight: 900;
+}
+
+.card4 {
+  background-image: url(./pic-4.png);
+  background-size: cover;
+  background-repeat: no-repeat;
+  height: 300px;
+  width: 40%;
+  margin: 15px 10px;
+  border-radius: 30px;
+  transition-duration: 1s;
+}
+
+.card4 h4 {
+  font-size: 1.1rem;
+  margin-left: 10px;
+  margin-bottom: 0px;
+  color:white;
+}
+
+.card4 p {
+  font-size: 1.6rem;
+  margin-left: 10px;
+  color:white;
+  font-weight: 600;
+}
+
+.card:hover {
+  transform: translateY(-20px);
+}
